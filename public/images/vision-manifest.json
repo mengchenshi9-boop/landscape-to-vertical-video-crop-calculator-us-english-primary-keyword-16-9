@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23T02:33:55.464Z",
+  "assets": {
+    "/images/vertical-video-on-phone.png": {
+      "path": "/images/vertical-video-on-phone.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A hand holds a white-cased smartphone in portrait showing a vertical video call with a man on screen and a small self-view thumbnail; blurred gray background.",
+      "subjectTags": [
+        "hand",
+        "smartphone",
+        "vertical video",
+        "video call",
+        "portrait"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-23T02:33:55.464Z",
+      "sourceEtag": "8f4b9effb135b54334ef51d3d1d3c70a"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-23T02:33:55.464Z"
+  }
+}

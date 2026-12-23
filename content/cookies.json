@@ -1,0 +1,39 @@
+{
+  "title": "Cookies",
+  "description": "Which cookies this site uses (none for ads or tracking), why no consent banner appears, and how to clear them.",
+  "h1": "Cookies",
+  "heroText": "This site sets no advertising or tracking cookies, which is why no consent banner appears.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "categories",
+      "title": "Cookie categories in use",
+      "body": "Only the first category applies here.",
+      "items": [
+        {
+          "title": "Strictly necessary",
+          "body": "Nothing beyond what a page needs to work. It cannot be switched off."
+        },
+        {
+          "title": "Advertising and tracking",
+          "body": "None. No page sets a cookie to follow you across sites or to recognise you on a return visit."
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "title": "Consent and withdrawal",
+      "body": "Because nothing non-essential is set, the site asks for no consent and makes no cookie choices on your behalf.",
+      "items": [
+        {
+          "title": "Withdrawing",
+          "body": "To remove anything the browser has stored for this site, clear this site's cookies and site data in your browser's settings."
+        },
+        {
+          "title": "Other data",
+          "body": "The anonymous counts and contact messages are described in the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ]
+}

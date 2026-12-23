@@ -1,0 +1,48 @@
+{
+  "title": "Contact: Report a Wrong Crop Result or Ask for a Feature",
+  "description": "Send a message about a crop result that looks wrong, a feature you need, or your data, and find out what to include.",
+  "h1": "Contact",
+  "heroText": "Write through the form on this page. Messages reach the owner of the site, who reads every one.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these, and each is faster to answer with one or two details.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include your video's width and height, the target shape, the subject position and the figure you expected instead."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say which editor you use and the number you could not find. Requests shape what gets built next."
+        },
+        {
+          "title": "Your data",
+          "body": "Ask for a copy or deletion of a message you sent, or question about the [privacy policy](/privacy/). Quote the date you wrote."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "There is no support for editing software, only for the crop numbers themselves.",
+      "items": [
+        {
+          "title": "Your editor",
+          "body": "Questions about where a crop setting lives belong with that software's own help."
+        },
+        {
+          "title": "Platform uploads",
+          "body": "Rejected or blurry uploads are a matter for the platform, though the [calculator](/) may give you a better size to try."
+        }
+      ]
+    },
+    {
+      "id": "reply",
+      "title": "About replies",
+      "body": "Add an email address inside your message if you would like an answer; leave it out and the message still arrives."
+    }
+  ]
+}

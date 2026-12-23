@@ -1,0 +1,55 @@
+{
+  "title": "Terms of Use",
+  "description": "The rules for using this site, what the crop results do and do not promise, and who is responsible for what.",
+  "h1": "Terms of Use",
+  "heroText": "By using this site you accept these terms. They are short because the site is small.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Acceptable use",
+      "body": "Use the [calculator](/) for any personal or commercial project, and do not overload it or try to break it.",
+      "items": [
+        {
+          "title": "Your content",
+          "body": "You are responsible for the video you crop and for having the rights to it."
+        },
+        {
+          "title": "The numbers",
+          "body": "Crop results are yours to use; the site itself, including its text, may not be republished as another site."
+        }
+      ]
+    },
+    {
+      "id": "warranty",
+      "title": "What is and is not promised",
+      "body": "The results are arithmetic on the dimensions you type, offered as an aid and without any guarantee.",
+      "items": [
+        {
+          "title": "Check before you export",
+          "body": "Confirm the crop in your editor's preview. How a platform finally displays a video is set by that platform."
+        },
+        {
+          "title": "Availability",
+          "body": "The site may change or stop at any time, and results are not guaranteed to be error-free."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Liability and ending use",
+      "body": "To the extent the law allows, the owner is not liable for losses that follow from using a result, such as a re-edited or re-uploaded video.",
+      "items": [
+        {
+          "title": "Termination",
+          "body": "The owner may block anyone who misuses the site. These terms apply for as long as you use it."
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Independent site",
+      "body": "This site is independent and not affiliated with, sponsored by or endorsed by YouTube or any other platform or software named on its pages. Those names belong to their owners and are used only to describe where a video goes. Questions go through the [contact page](/contact/)."
+    }
+  ]
+}

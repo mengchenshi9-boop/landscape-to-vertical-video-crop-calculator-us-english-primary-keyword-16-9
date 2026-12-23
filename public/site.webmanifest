@@ -1,0 +1,16 @@
+{
+  "name": "Landscape To Vertical Video Crop Calculator — US English. Primary Keyword: 16:9",
+  "short_name": "Landscape To Vertical Vi",
+  "description": "Get the exact 9:16 crop width, height and offset for your landscape video. No upload, no sign-up. Free in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#cde84a",
+  "theme_color": "#cde84a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

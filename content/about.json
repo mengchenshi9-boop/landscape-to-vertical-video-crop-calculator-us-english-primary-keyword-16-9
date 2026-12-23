@@ -1,0 +1,58 @@
+{
+  "title": "About This Site: How the Crop Calculator Works",
+  "description": "Who runs this crop calculator, how it works out a 9:16 crop in your browser, and what it leaves out.",
+  "h1": "About this crop calculator",
+  "heroText": "This site is for video creators and social media managers who already have an editor and only need the numbers for turning a landscape clip into a vertical one. [Open the calculator](/) to try it.",
+  "ctas": [
+    {
+      "label": "Open the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a result is made",
+      "body": "The calculator reads four things: your video's width and height, the shape you want and where the subject sits.",
+      "items": [
+        {
+          "title": "Where it runs",
+          "body": "In your browser, on a phone or a computer. Nothing is uploaded and no file is read."
+        },
+        {
+          "title": "What it returns",
+          "body": "A crop width and height, the distance from the top-left corner of your video to the crop, and the share of the frame kept."
+        },
+        {
+          "title": "Its limits",
+          "body": "It needs a current browser with JavaScript on. It judges by the position you choose and never looks at the picture itself."
+        }
+      ]
+    },
+    {
+      "id": "not-doing",
+      "title": "What it does not do",
+      "body": "The tool stops at the numbers, on purpose.",
+      "items": [
+        {
+          "title": "No editing",
+          "body": "It does not cut, export or re-encode a video. You apply the result in your own editor."
+        },
+        {
+          "title": "No platform size charts",
+          "body": "It does not list what each social platform requires. Check the platform's own help pages for that."
+        },
+        {
+          "title": "No account",
+          "body": "There is nothing to sign in to and nothing to buy. A result is a starting aid: confirm it in your editor's preview before you export."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it and how to reach them",
+      "body": "This is an independent site run by its owner, with no team behind it. If a result looks wrong or something is missing, the [contact page](/contact/) explains what to send."
+    }
+  ]
+}

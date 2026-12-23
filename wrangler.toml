@@ -61,3 +61,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4ad29b1f-e20-landscape-to-ve.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+# Contact messages and aggregate events are kept in D1, bound as DB. The account was at its
+# D1 limit on 2026-12-23, so no database exists yet. Once one is free, create both and add
+# under [env.preview] and [env.production]:
+#   [[env.preview.d1_databases]] binding = "DB" database_name = "landscape-crop-preview" database_id = "<id>"
+#   npx wrangler d1 migrations apply DB --env preview --remote   (same with --env production)

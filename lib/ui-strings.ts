@@ -1,54 +1,41 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+const S: Record<string, Partial<typeof primary>> = {};
 
-/** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  innerBackTitle: "Work out a crop", innerBackLine: "Type your video's size and read the crop in pixels.", innerBackAction: "Open the crop calculator",
+  contactName: "Name", contactEmail: "Email for the reply", contactMessage: "Message", contactSend: "Send message", contactSending: "Sending…", contactSent: "Your message was stored. We reply within two working days.", contactFailed: "The message could not be sent. Check your connection and try again.", contactRetention: "Messages are kept for 90 days, then deleted.",
+  menuOpen: "Open menu", menuClose: "Close menu", skipToContent: "Skip to content",
+  cropWidth: "Video width (px)", cropHeight: "Video height (px)", cropTarget: "Target shape", cropPosition: "Subject position",
+  cropCustomX: "Custom X (% of room)", cropToolLabel: "Crop calculator",
+  cropCustomHint: "0 keeps the subject at the left edge, 100 at the right edge.",
+  homeBackTitle: "Crop another frame", homeBackLine: "Type its size and read the crop in pixels.", homeBackAction: "Open the crop calculator",
+  cropOpt916: "9:16 Shorts/Reels", cropOpt45: "4:5 feed post", cropOpt11: "1:1 square",
+  cropPosCenter: "Center", cropPosLeft: "Left", cropPosRight: "Right", cropPosCustom: "Custom",
+  cropSize: "Crop size", cropOffsetX: "Offset X from left", cropOffsetY: "Offset Y from top", cropKept: "Frame kept", cropLost: "Frame cropped away",
+  cropCopy: "Copy crop figures", cropCopied: "Copied",
+  cropDiagramAlt: "The landscape frame with the vertical crop window drawn in it",
+  cropDiagramCaption: "Your frame, with the crop window drawn where it lands",
+  cropErrorWider: "This crop is wider than your video. Pick a wider shape or check the width and height: the height may be the width.",
+  cropErrorInvalid: "Enter a whole number of pixels for the width and height.",
+  cropErrorCustom: "Enter a percentage from 0 to 100 for the custom position.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
 export type UiStrings = Record<UiStringKey, string>;
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
-
-/** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
   const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
+  const own = S[code] ?? S[code.split("-")[0]] ?? {};
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
 export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
   return new Intl.NumberFormat(language || "en", options).format(value);
 }
 
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }

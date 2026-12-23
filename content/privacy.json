@@ -43,6 +43,11 @@
       "id": "rights",
       "title": "Your rights and contact",
       "body": "Depending on where you live, you may ask for a copy of a message you sent, for it to be corrected or deleted, or for an objection to its use. Write through the [contact page](/contact/) and name the date of the message."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ]
 }

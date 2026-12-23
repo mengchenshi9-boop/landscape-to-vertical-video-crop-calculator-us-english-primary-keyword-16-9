@@ -1,39 +1,25 @@
 {
-  "title": "Cookies",
-  "description": "Which cookies this site uses (none for ads or tracking), why no consent banner appears, and how to clear them.",
-  "h1": "Cookies",
-  "heroText": "This site sets no advertising or tracking cookies, which is why no consent banner appears.",
+  "title": "Cookie Policy — 16:9 Crop Calculator",
+  "description": "Cookie Policy for Landscape To Vertical Video Crop Calculator — US English. Primary Keyword: 16:9: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Landscape To Vertical Video Crop Calculator — US English. Primary Keyword: 16:9. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "categories",
-      "title": "Cookie categories in use",
-      "body": "Only the first category applies here.",
-      "items": [
-        {
-          "title": "Strictly necessary",
-          "body": "Nothing beyond what a page needs to work. It cannot be switched off."
-        },
-        {
-          "title": "Advertising and tracking",
-          "body": "None. No page sets a cookie to follow you across sites or to recognise you on a return visit."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "consent",
-      "title": "Consent and withdrawal",
-      "body": "Because nothing non-essential is set, the site asks for no consent and makes no cookie choices on your behalf.",
-      "items": [
-        {
-          "title": "Withdrawing",
-          "body": "To remove anything the browser has stored for this site, clear this site's cookies and site data in your browser's settings."
-        },
-        {
-          "title": "Other data",
-          "body": "The anonymous counts and contact messages are described in the [privacy policy](/privacy/)."
-        }
-      ]
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-23"
+  }
 }

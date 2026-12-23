@@ -196,10 +196,13 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleApi } from "./backend/contact.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    if (new URL(request.url).pathname.startsWith("/api/")) return handleApi(request, env);
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);

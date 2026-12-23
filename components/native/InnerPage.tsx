@@ -21,8 +21,16 @@ export function InnerPage({ content, children, toolLink = true }: { content: Pag
         {children}
         {content.sections.map((s) => (
           <Section key={s.id} id={s.id} title={s.title}>
-            {s.body ? <p className="inner-body">{s.body}</p> : null}
-            {s.items?.length ? <Points items={s.items.map((it, i) => { const o = (typeof it === "object" && it ? it : { body: String(it) }) as Record<string, unknown>; return { title: o.title ? toText(o.title) : undefined, text: toText(o.body ?? ""), key: String(i) }; })} /> : null}
+            {s.body ? <p className="inner-body">{renderCopy(s.body)}</p> : null}
+            {s.items?.length ? (
+              <Points
+                items={s.items.map((it, i) => {
+                  const o = (typeof it === "object" && it ? it : { body: String(it) }) as Record<string, unknown>;
+                  const text = toText(o.body ?? "");
+                  return { title: o.title ? toText(o.title) : undefined, text, key: String(i) };
+                })}
+              />
+            ) : null}
           </Section>
         ))}
         {content.faq?.length ? <Section id="faq" title="Questions"><Faq items={content.faq.map((f, i) => ({ ...f, key: String(i) }))} /></Section> : null}

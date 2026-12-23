@@ -13,7 +13,6 @@ export function InnerPage({ content, children, toolLink = true }: { content: Pag
   const t = uiStringsFor("en");
   return (
     <PageShell>
-      <main id="main">
         <header className="inner-head">
           <h1>{content.h1}</h1>
           {content.heroText ? <p>{renderCopy(content.heroText)}</p> : null}
@@ -35,7 +34,6 @@ export function InnerPage({ content, children, toolLink = true }: { content: Pag
         ))}
         {content.faq?.length ? <Section id="faq" title="Questions"><Faq items={content.faq.map((f, i) => ({ ...f, key: String(i) }))} /></Section> : null}
         {toolLink ? <Closing id="back-to-tool" title={t.innerBackTitle} line={t.innerBackLine} action={<a className="ss-btn ss-btn-primary" href="/#crop-calculator">{t.innerBackAction}</a>} /> : null}
-      </main>
     </PageShell>
   );
 }

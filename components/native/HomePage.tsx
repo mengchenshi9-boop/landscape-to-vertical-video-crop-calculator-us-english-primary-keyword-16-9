@@ -11,7 +11,6 @@ export default function HomePage() {
   const t = uiStringsFor("en");
   return (
     <PageShell>
-      <main id="main">
         <HeroTool id="crop-calculator" title={content.h1}>
           <CropCalculator strings={t} />
         </HeroTool>
@@ -22,7 +21,6 @@ export default function HomePage() {
           </Section>
         ) : null}
         <Closing id="back" title={t.homeBackTitle} line={t.homeBackLine} action={<a className="ss-btn ss-btn-primary" href="#crop-calculator">{t.homeBackAction}</a>} />
-      </main>
     </PageShell>
   );
 }

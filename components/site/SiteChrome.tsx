@@ -86,7 +86,7 @@ export function PageShell({ children }: { children: ReactNode }) {
     <>
       <SkipLink />
       <SiteHeader />
-      {children}
+      <main id="main">{children}</main>
       <SiteFooter />
     </>
   );

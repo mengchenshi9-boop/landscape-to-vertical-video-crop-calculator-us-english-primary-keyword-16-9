@@ -27,12 +27,13 @@ export function SiteHeader({ config: cfg = config as unknown as SiteConfig, curr
   const [open, setOpen] = useState(false);
   return (
     <header className="site-header">
+      <div className="site-header-row">
       <a className="site-brand" href="/" aria-label={cfg.brandName}>
         {cfg.brandLogo ? <img className="brand-logo" src={config.brandLogo} alt="" width="28" height="28" /> : null}
         <span className="brand-wordmark">16:9 Crop Calculator</span>
       </a>
       <nav className="site-nav" aria-label="Site">
-        {cfg.nav.map((l) => (
+        {config.nav.map((l) => (
           <a key={l.href} href={l.href} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</a>
         ))}
         {links.map((l) => (
@@ -42,6 +43,7 @@ export function SiteHeader({ config: cfg = config as unknown as SiteConfig, curr
       <button type="button" className="site-menu" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>
         {open ? t.menuClose : t.menuOpen}
       </button>
+      </div>
       {open ? (
         <nav id="site-menu" className="site-menu-panel" aria-label="Site">
           {[...cfg.nav, ...links].map((l) => (
@@ -72,7 +74,9 @@ export function SiteFooter() {
           <p>Crop figures for 9:16, 4:5 and 1:1 from any landscape frame.</p>
         </div>
       </div>
+      <div className="site-footer-inner">
       <p className="site-smallprint">{config.footerNote ? <span>{config.footerNote} </span> : null}© {new Date().getFullYear()} {config.brandName}</p>
+      </div>
     </footer>
   );
 }

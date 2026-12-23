@@ -86,3 +86,4 @@
 .contact-form input,.contact-form textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:var(--radius-s);background:var(--background);color:inherit}
 .contact-form button{justify-self:start;min-height:44px}
 .contact-retention,.contact-line{font-size:.9rem;opacity:.8}
+@media (max-width:360px){.crop-tool .ss-fields{grid-template-columns:minmax(0,1fr)}.crop-tool .ss-field{min-width:0}.crop-tool select,.crop-tool input{min-width:0}}

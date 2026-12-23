@@ -17,8 +17,9 @@
   ],
   "sections": [
     {
-      "body": "The usual starting point is a 1920x1080 video, YouTube's 1080p HD size ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)). The rows also show a 720p clip. Each is what the calculator returns for that source, target and subject position, at full height.",
       "id": "example",
+      "title": "Example crops for a 16:9 video",
+      "body": "The usual starting point is a 1920x1080 video, YouTube's 1080p HD size ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)). The rows also show a 720p clip. Each is what the calculator returns for that source, target and subject position, at full height.",
       "table": {
         "caption": "Crop dimensions and offsets at full height",
         "columns": [
@@ -87,51 +88,50 @@
             ]
           }
         ]
-      },
-      "title": "Example crops for a 16:9 video"
+      }
     },
     {
-      "body": "A cropped 9:16 file is what you upload as a YouTube Short, and Shorts are accepted at up to 1080p ([YouTube Help](https://support.google.com/youtube/answer/10059070?hl=en)).",
       "id": "vertical-video",
+      "title": "Where a vertical video goes",
+      "body": "A cropped 9:16 file is what you upload as a YouTube Short, and Shorts are accepted at up to 1080p ([YouTube Help](https://support.google.com/youtube/answer/10059070?hl=en)).",
       "items": [
         {
-          "body": "YouTube adds its own padding around a vertical video on a computer and asks creators not to bake bars into the file ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)).",
-          "title": "Leave out the black bars"
+          "title": "Leave out the black bars",
+          "body": "YouTube adds its own padding around a vertical video on a computer and asks creators not to bake bars into the file ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en))."
         },
         {
-          "body": "A Short may be square ([YouTube Help](https://support.google.com/youtube/answer/12779649?hl=en)), which is why a 1:1 crop is offered when you want more of the scene.",
-          "title": "Square counts as a Short too"
+          "title": "Square counts as a Short too",
+          "body": "A Short may be square ([YouTube Help](https://support.google.com/youtube/answer/12779649?hl=en)), which is why a 1:1 crop is offered when you want more of the scene."
         }
-      ],
-      "title": "Where a vertical video goes"
+      ]
     },
     {
-      "body": "Every crop dimension on this page comes from four lines of arithmetic. The result updates as you type, and Copy result beside the form puts the crop size, X, Y and percentage kept on your clipboard.",
       "id": "formula",
+      "title": "The aspect ratio formula",
+      "body": "Every number on this page comes from four lines of arithmetic. The result updates as you type, with no button to press. Copy result beside the form puts four lines on your clipboard: crop size, X, Y and the share of the frame kept.",
       "steps": [
         {
-          "body": "A 9:16 aspect ratio is taller than 16:9, so the crop keeps your video's full height and only the width shrinks. The same holds for 4:5 and 1:1.",
-          "title": "Crop height"
+          "title": "Crop height",
+          "body": "A 9:16 aspect ratio is taller than 16:9, so the crop keeps your video's full height and only the width shrinks. The same holds for 4:5 and 1:1."
         },
         {
-          "body": "Multiply that height by the target's width ratio and divide by its height ratio (9 and 16 for a Short), then round to the nearest even pixel, since half a pixel cannot be cropped.",
-          "title": "Crop width"
+          "title": "Crop width",
+          "body": "Multiply that height by the target's width ratio and divide by its height ratio (9 and 16 for a Short), then round to the nearest even pixel, since half a pixel cannot be cropped."
         },
         {
-          "body": "Subtract the crop width from your video's width to find the side room. Centre the subject and half sits on each side; pin it left and X is 0. Custom position sets X as a share of that room, from 0 to 100.",
-          "title": "Crop offset"
+          "title": "Crop offset",
+          "body": "Subtract the crop width from your video's width to find the side room. Centre the subject and half sits on each side; pin it left and X is 0. Custom position sets X as a share of that room: type 25 in a 1920x1080 frame and X is 328."
         },
         {
-          "body": "Divide the crop width by your video's width for the share of the picture that survives. The calculator shows the fewest decimals that stay within 0.05 points of the exact value.",
-          "title": "Frame kept"
+          "title": "Frame kept",
+          "body": "Divide the crop width by your video's width for the share of the picture that survives. The calculator shows the fewest decimals that stay within 0.05 points of the exact value."
         }
-      ],
-      "title": "The aspect ratio formula"
+      ]
     },
     {
-      "body": "The calculator at the top is open with a 1920x1080 source ready to adjust. If a dimension comes back as a message instead of numbers, the form says which entry to fix: a source narrower than the target shape cannot be cropped to it at full height.",
       "id": "start",
-      "title": "Work out your crop now"
+      "title": "Work out your crop now",
+      "body": "The calculator at the top is open with a 1920x1080 source ready to adjust. Change a dimension or pick another target and the numbers follow at once. If a message appears instead, the form says which entry to fix: a source narrower than the target shape cannot be cropped to it at full height."
     }
   ],
   "faq": [

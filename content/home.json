@@ -17,9 +17,8 @@
   ],
   "sections": [
     {
+      "body": "The usual starting point is a 1920x1080 video, YouTube's 1080p HD size ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)). The rows also show a 720p clip. Each is what the calculator returns for that source, target and subject position, at full height.",
       "id": "example",
-      "title": "Example crops for a 16:9 video",
-      "body": "The usual starting point is a 1920x1080 video, YouTube's 1080p HD size ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)). The rows also show a 720p clip.",
       "table": {
         "caption": "Crop dimensions and offsets at full height",
         "columns": [
@@ -88,64 +87,73 @@
             ]
           }
         ]
-      }
+      },
+      "title": "Example crops for a 16:9 video"
     },
     {
-      "id": "vertical-video",
-      "title": "Where a vertical video goes",
       "body": "A cropped 9:16 file is what you upload as a YouTube Short, and Shorts are accepted at up to 1080p ([YouTube Help](https://support.google.com/youtube/answer/10059070?hl=en)).",
+      "id": "vertical-video",
       "items": [
         {
-          "title": "Leave out the black bars",
-          "body": "YouTube adds its own padding around a vertical video on a computer and asks creators not to bake bars into the file ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en))."
+          "body": "YouTube adds its own padding around a vertical video on a computer and asks creators not to bake bars into the file ([YouTube Help](https://support.google.com/youtube/answer/6375112?hl=en)).",
+          "title": "Leave out the black bars"
         },
         {
-          "title": "Square counts as a Short too",
-          "body": "A Short may be square ([YouTube Help](https://support.google.com/youtube/answer/12779649?hl=en)), which is why a 1:1 crop is offered when you want more of the scene."
+          "body": "A Short may be square ([YouTube Help](https://support.google.com/youtube/answer/12779649?hl=en)), which is why a 1:1 crop is offered when you want more of the scene.",
+          "title": "Square counts as a Short too"
         }
-      ]
+      ],
+      "title": "Where a vertical video goes"
     },
     {
+      "body": "Every crop dimension on this page comes from four lines of arithmetic. The result updates as you type, and Copy result beside the form puts the crop size, X, Y and percentage kept on your clipboard.",
       "id": "formula",
-      "title": "The aspect ratio formula",
-      "body": "Every crop dimension on this page comes from four lines of arithmetic.",
       "steps": [
         {
-          "title": "Crop height",
-          "body": "A 9:16 aspect ratio is taller than 16:9, so the crop keeps your video's full height and only the width shrinks."
+          "body": "A 9:16 aspect ratio is taller than 16:9, so the crop keeps your video's full height and only the width shrinks. The same holds for 4:5 and 1:1.",
+          "title": "Crop height"
         },
         {
-          "title": "Crop width",
-          "body": "Multiply that height by 9, divide by 16 and round to the nearest even pixel, since half a pixel cannot be cropped."
+          "body": "Multiply that height by the target's width ratio and divide by its height ratio (9 and 16 for a Short), then round to the nearest even pixel, since half a pixel cannot be cropped.",
+          "title": "Crop width"
         },
         {
-          "title": "Crop offset",
-          "body": "Subtract the crop width from your video's width to find the side room. Centre the subject and half sits on each side; pin it left and the X offset is 0."
+          "body": "Subtract the crop width from your video's width to find the side room. Centre the subject and half sits on each side; pin it left and X is 0. Custom position sets X as a share of that room, from 0 to 100.",
+          "title": "Crop offset"
         },
         {
-          "title": "Frame kept",
-          "body": "Divide the crop width by your video's width for the share of the picture that survives."
+          "body": "Divide the crop width by your video's width for the share of the picture that survives. The calculator shows the fewest decimals that stay within 0.05 points of the exact value.",
+          "title": "Frame kept"
         }
-      ]
+      ],
+      "title": "The aspect ratio formula"
     },
     {
+      "body": "The calculator at the top is open with a 1920x1080 source ready to adjust. If a dimension comes back as a message instead of numbers, the form says which entry to fix: a source narrower than the target shape cannot be cropped to it at full height.",
       "id": "start",
-      "title": "Work out your crop now",
-      "body": "The calculator at the top is open with a 1920x1080 source ready to adjust."
+      "title": "Work out your crop now"
     }
   ],
   "faq": [
     {
       "question": "How much of a 16:9 video is lost in a 9:16 crop?",
-      "answer": "Roughly two thirds of the width. You keep a strip as tall as your video and a little over half as wide, so the scenery on either side goes. That is why the subject position matters more than the exact size."
+      "answer": "Roughly two thirds of the width. You keep a strip as tall as your video and a little over half as wide, so the scenery on either side goes. A 1920x1080 source keeps 608 x 1080, or 31.7% of the frame, which is why the subject position matters more than the exact size."
     },
     {
       "question": "Why is the crop width an even number?",
-      "answer": "A 9:16 window inside a 1080-high frame is not a whole number of pixels wide. The calculator rounds it to the nearest even pixel so you get a size you can type straight into your editor."
+      "answer": "A 9:16 window inside a 1080-high frame is 607.5 pixels wide. The calculator rounds it to the nearest even pixel, 608, so you get a size you can type straight into your editor."
     },
     {
       "question": "Does the calculator upload or store my video?",
       "answer": "No. You type a width and a height and nothing else. No video file leaves your device and the result is worked out in your browser. What the site does record is listed in the [privacy policy](/privacy/)."
+    },
+    {
+      "question": "How do I copy the result?",
+      "answer": "Press Copy result beside the form. Four lines go to your clipboard: the crop size, X, Y and the percentage kept, ready to paste into notes or a message."
+    },
+    {
+      "question": "Can I choose where the crop starts?",
+      "answer": "Yes. Centre, left and right are one click. Pick Custom position and a number field appears: 0 pins the crop to the left edge, 100 to the right, and 50 is the same as Centre."
     },
     {
       "question": "Can I use the crop numbers for client work?",
@@ -162,14 +170,14 @@
       {
         "@type": "Organization",
         "@id": "https://site.example/#organization",
-        "name": "Landscape To Vertical Video Crop Calculator — US English. Primary Keyword: 16:9",
+        "name": "16:9 to 9:16 Crop Calculator",
         "url": "https://site.example/"
       },
       {
         "@type": "WebSite",
         "@id": "https://site.example/#website",
         "url": "https://site.example/",
-        "name": "Landscape To Vertical Video Crop Calculator — US English. Primary Keyword: 16:9",
+        "name": "16:9 to 9:16 Crop Calculator",
         "publisher": {
           "@id": "https://site.example/#organization"
         }

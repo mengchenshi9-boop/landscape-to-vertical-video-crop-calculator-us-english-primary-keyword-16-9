@@ -1,4 +1,5 @@
 "use client";
+import { renderCopy } from "@/lib/render-copy";
 import { PageShell, SiteHeader, SiteFooter, SkipLink } from "@/components/site/SiteChrome";
 import { Section, Points, Faq, Closing } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -36,23 +37,4 @@ export function InnerPage({ content, children, toolLink = true }: { content: Pag
         {toolLink ? <Closing id="back-to-tool" title={t.innerBackTitle} line={t.innerBackLine} action={<a className="ss-btn ss-btn-primary" href="/#crop-calculator">{t.innerBackAction}</a>} /> : null}
     </PageShell>
   );
-}
-
-
-function renderCopy(value: string) {
-  const text = String(value ?? "");
-  const MARKUP = new RegExp("(\\*\\*[^*]+\\*\\*|\\[[^\\]]+\\]\\([^)\\s]+\\))", "g");
-  const chunks = text.split(MARKUP);
-  return chunks.map((chunk, index) => {
-    const bold = new RegExp("^\\*\\*([^*]+)\\*\\*$").exec(chunk);
-    if (bold) return <strong key={index}>{bold[1]}</strong>;
-    const link = new RegExp("^\\[([^\\]]+)\\]\\(([^)\\s]+)\\)$").exec(chunk);
-    if (!link) return chunk;
-    const label = link[1];
-    const href = link[2];
-    if (href.startsWith("https://")) {
-      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
-    }
-    return <a key={index} href={href} data-prose-link="">{label}</a>;
-  });
 }

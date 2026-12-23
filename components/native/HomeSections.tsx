@@ -1,3 +1,4 @@
+import { renderCopy } from "@/lib/render-copy";
 import { Section, Points } from "@/components/Layout";
 
 export type PageJson = { h1?: string; heroText?: string; title?: string; description?: string; faqTitle?: string; sections: { id?: string; title?: string; body?: string; lead?: string; items?: unknown[]; steps?: unknown[]; table?: unknown }[]; faq?: { question: string; answer: string }[] };
@@ -13,15 +14,14 @@ export function RenderSection({ s }: { s: PageJson["sections"][number] }) {
   const table = s.table as { caption?: string; columns?: string[]; rows?: { cells: string[] }[] } | undefined;
   return (
     <Section key={s.id} id={s.id} title={s.title} lead={s.lead}>
-      {s.body ? <p className="inner-body">{s.body}</p> : null}
+      {s.body ? <p className="inner-body">{renderCopy(s.body)}</p> : null}
       {table?.rows?.length && table.columns ? (
         <div className="ss-scroll">
-          <div className="ss-scroll"><table className="ss-table">
+          <table className="ss-table">
           {table.caption ? <caption>{table.caption}</caption> : null}
           <thead><tr>{table.columns.map((h: string, i: number) => <th key={i} scope="col">{h}</th>)}</tr></thead>
-          <tbody>{table.rows.map((r: { cells: string[] }, i: number) => <tr key={i}>{r.cells.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+          <tbody>{table.rows.map((r: { cells: string[] }, i: number) => <tr key={i}>{r.cells.map((c, j) => <td key={j}>{renderCopy(c)}</td>)}</tr>)}</tbody>
           </table></div>
-        </div>
       ) : null}
       {items.length ? <Points items={items} /> : null}
     </Section>

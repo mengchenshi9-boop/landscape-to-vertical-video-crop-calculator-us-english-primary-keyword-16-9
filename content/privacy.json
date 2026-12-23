@@ -8,11 +8,11 @@
     {
       "id": "data",
       "title": "What is kept",
-      "body": "Three kinds of data exist, and two of them never leave your device.",
+      "body": "Two kinds of data exist, and one of them never leaves your device.",
       "items": [
         {
           "title": "Calculator inputs",
-          "body": "Your video's dimensions and settings are used on the page and discarded when you leave. They are not sent to or stored on the server."
+          "body": "Your video's width, height, target shape and subject position are used on the page and discarded when you leave. They are not sent to or stored on the server, and no video is ever uploaded: the calculator only reads numbers."
         },
         {
           "title": "Contact messages",
@@ -20,7 +20,7 @@
         },
         {
           "title": "Anonymous counts",
-          "body": "Page loads, finished calculations and copied results are counted with no device identifier and no cookies, to learn whether the calculator is useful."
+          "body": "Page views, clicks, finished calculations and copied results are counted in aggregate with no device identifier and no cookies, to learn whether the calculator is useful."
         }
       ]
     },
@@ -47,7 +47,7 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "No file ever reaches this site. The calculator works on the width and height you type and uploads nothing, so there is no video, audio or image to store, and the anonymous counts it records say only that a calculation finished or a result was copied, never a file's content or name."
     }
   ]
 }

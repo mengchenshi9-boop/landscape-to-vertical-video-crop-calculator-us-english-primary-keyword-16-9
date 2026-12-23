@@ -1,6 +1,6 @@
 "use client";
 import { PageShell, SiteHeader, SiteFooter, SkipLink } from "@/components/site/SiteChrome";
-import { HeroTool, Section, Points, Faq, Closing } from "@/components/Layout";
+import { Section, Points, Faq, Closing } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 type SectionJson = { id?: string; title?: string; body?: string; items?: unknown[] };
@@ -43,11 +43,12 @@ export function InnerPage({ content, children, toolLink = true }: { content: Pag
 
 function renderCopy(value: string) {
   const text = String(value ?? "");
-  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  const MARKUP = new RegExp("(\\*\\*[^*]+\\*\\*|\\[[^\\]]+\\]\\([^)\\s]+\\))", "g");
+  const chunks = text.split(MARKUP);
   return chunks.map((chunk, index) => {
-    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    const bold = new RegExp("^\\*\\*([^*]+)\\*\\*$").exec(chunk);
     if (bold) return <strong key={index}>{bold[1]}</strong>;
-    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    const link = new RegExp("^\\[([^\\]]+)\\]\\(([^)\\s]+)\\)$").exec(chunk);
     if (!link) return chunk;
     const label = link[1];
     const href = link[2];
